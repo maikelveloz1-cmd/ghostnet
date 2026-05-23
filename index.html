@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>GhostNet Cuba - Chat Seguro y Anónimo | Descarga Gratis</title>
+    <meta name="description" content="GhostNet Cuba es un chat seguro, anónimo y cifrado. Sin registro de email. Disponible para Windows, Terminal, Android y Web. ¡Descarga gratis!">
+    <meta name="keywords" content="chat seguro, chat anónimo, chat cuba, ghostnet, mensajería cifrada, chat gratis, windows, android, web">
+    <meta name="author" content="GhostNet Cuba">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://maikelveloz1-cmd.github.io/ghostnet-web/">
+    <meta property="og:title" content="GhostNet Cuba - Chat Seguro y Anónimo">
+    <meta property="og:description" content="Chat seguro, anónimo y cifrado. Sin registro de email. Disponible para Windows, Terminal, Android y Web.">
+    <meta property="og:image" content="https://maikelveloz1-cmd.github.io/ghostnet-web/assets/og-image.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://maikelveloz1-cmd.github.io/ghostnet-web/">
+    <meta property="twitter:title" content="GhostNet Cuba - Chat Seguro y Anónimo">
+    <meta property="twitter:description" content="Chat seguro, anónimo y cifrado. Sin registro de email.">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://maikelveloz1-cmd.github.io/ghostnet-web/">
+    
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0a0e14">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="assets/icon-192.png">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data / Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "GhostNet Cuba",
+      "description": "Chat seguro, anónimo y cifrado para la comunidad cubana",
+      "applicationCategory": "Communication",
+      "operatingSystem": "Windows, Linux, Android, Web",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@type": "Organization", "name": "GhostNet Cuba" }
+    }
+    </script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'monospace'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        ghost: { 400: '#1aff1a', 500: '#00e676', 600: '#00b84c', 700: '#008a2e', 800: '#005c18', 900: '#002e08' }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        * { scroll-behavior: smooth; }
+        body { background: #0a0e14; font-family: 'Inter', sans-serif; }
+        .gradient-text { background: linear-gradient(135deg, #00e676, #00b84c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .glow { box-shadow: 0 0 30px rgba(0, 230, 118, 0.3); }
+        .glow:hover { box-shadow: 0 0 50px rgba(0, 230, 118, 0.5); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0, 230, 118, 0.2); }
+        .matrix-bg { background-image: linear-gradient(rgba(0, 230, 118, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 230, 118, 0.05) 1px, transparent 1px); background-size: 40px 40px; }
+        @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.8; } }
+        .pulse-animation { animation: pulse 3s infinite; }
+    </style>
+</head>
+<body class="text-white">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full z-50 bg-[#0a0e14]/95 backdrop-blur-md border-b border-green-900/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-3">
+                    <i class="fas fa-ghost text-2xl text-green-400"></i>
+                    <span class="text-xl font-bold font-mono">Ghost<span class="text-green-400">Net</span> <span class="text-gray-500 text-sm">Cuba</span></span>
+                </div>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="#servidor" class="text-gray-300 hover:text-green-400 transition text-sm"><i class="fas fa-server mr-1"></i> Servidor</a>
+                    <a href="#descargar" class="text-gray-300 hover:text-green-400 transition text-sm"><i class="fas fa-download mr-1"></i> Descargar</a>
+                    <a href="#caracteristicas" class="text-gray-300 hover:text-green-400 transition text-sm"><i class="fas fa-star mr-1"></i> Características</a>
+                    <a href="#faq" class="text-gray-300 hover:text-green-400 transition text-sm"><i class="fas fa-question-circle mr-1"></i> FAQ</a>
+                    <a href="chat/" class="bg-green-500 hover:bg-green-600 text-black font-bold px-5 py-2 rounded-full transition glow text-sm"><i class="fas fa-comments mr-1"></i> Chat Web</a>
+                </div>
+                <button class="md:hidden text-green-400 text-2xl" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-[#0a0e14] border-t border-green-900/30 px-4 py-4 space-y-3">
+            <a href="#servidor" class="block text-gray-300 py-2"><i class="fas fa-server mr-2"></i> Servidor</a>
+            <a href="#descargar" class="block text-gray-300 py-2"><i class="fas fa-download mr-2"></i> Descargar</a>
+            <a href="#caracteristicas" class="block text-gray-300 py-2"><i class="fas fa-star mr-2"></i> Características</a>
+            <a href="#faq" class="block text-gray-300 py-2"><i class="fas fa-question-circle mr-2"></i> FAQ</a>
+            <a href="chat/" class="block bg-green-500 text-black font-bold px-4 py-2 rounded-full text-center"><i class="fas fa-comments mr-1"></i> Chat Web</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="min-h-screen flex items-center justify-center matrix-bg relative overflow-hidden pt-16">
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <div class="w-[600px] h-[600px] bg-green-500/10 rounded-full blur-3xl pulse-animation"></div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10 py-20">
+            <div class="inline-flex items-center gap-2 bg-green-500/10 border border-green-500/30 rounded-full px-4 py-2 mb-8">
+                <i id="heroStatusIcon" class="fas fa-circle text-green-400 text-xs animate-pulse"></i>
+                <span id="heroStatusText" class="text-green-400 text-sm font-mono">Conectando con el servidor...</span>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                <span class="gradient-text">GhostNet</span><br>
+                <span class="text-white">Chat Seguro y Anónimo</span>
+            </h1>
+            
+            <p class="text-xl text-gray-400 mb-4 font-mono"><i class="fas fa-chevron-right text-green-400 mr-2"></i> Donde las mentes conectan...</p>
+            
+            <p class="text-gray-500 mb-10 max-w-xl mx-auto text-lg">
+                Comunicación cifrada, sin registros de email, completamente anónima. 
+                Diseñado para la comunidad cubana.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#descargar" class="bg-green-500 hover:bg-green-600 text-black font-bold px-8 py-4 rounded-full text-lg transition glow">
+                    <i class="fas fa-download mr-2"></i> Descargar Ahora
+                </a>
+                <a href="chat/" class="border border-green-500/50 hover:border-green-400 text-green-400 px-8 py-4 rounded-full text-lg transition">
+                    <i class="fas fa-comments mr-2"></i> Chat Web
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-8 max-w-lg mx-auto mt-16">
+                <div>
+                    <i class="fas fa-shield-haltered text-3xl text-green-400 mb-2"></i>
+                    <div class="text-gray-500 text-sm">Cifrado</div>
+                </div>
+                <div>
+                    <i class="fas fa-ghost text-3xl text-green-400 mb-2"></i>
+                    <div class="text-gray-500 text-sm">Anónimo</div>
+                </div>
+                <div>
+                    <i class="fas fa-bolt text-3xl text-green-400 mb-2"></i>
+                    <div class="text-gray-500 text-sm">Rápido</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESTADO DEL SERVIDOR -->
+    <section id="servidor" class="py-16 bg-[#0d1117]">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-2"><i class="fas fa-server text-green-400 mr-2"></i> Estado del <span class="gradient-text">Servidor</span></h2>
+                <p class="text-gray-400">Datos en tiempo real desde Railway</p>
+            </div>
+            
+            <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div>
+                        <i id="serverStatusIcon" class="fas fa-circle text-gray-500 text-2xl mb-2"></i>
+                        <div class="text-gray-500 text-sm">Estado</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-green-400 mb-2" id="serverUsers">-</div>
+                        <div class="text-gray-500 text-sm"><i class="fas fa-users mr-1"></i> Usuarios</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-green-400 mb-2" id="serverUptime">-</div>
+                        <div class="text-gray-500 text-sm"><i class="fas fa-clock mr-1"></i> Uptime</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-green-400 mb-2" id="serverVersion">-</div>
+                        <div class="text-gray-500 text-sm"><i class="fas fa-code-branch mr-1"></i> Versión</div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center mt-6">
+                    <div>
+                        <div class="text-2xl font-bold text-green-400 mb-2" id="serverMemory">-</div>
+                        <div class="text-gray-500 text-sm"><i class="fas fa-memory mr-1"></i> Memoria</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-green-400 mb-2" id="serverPlugins">-</div>
+                        <div class="text-gray-500 text-sm"><i class="fas fa-puzzle-piece mr-1"></i> Plugins</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-green-400 mb-2" id="serverMsgs">-</div>
+                        <div class="text-gray-500 text-sm"><i class="fas fa-envelope mr-1"></i> Mensajes</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-green-400 mb-2" id="serverConns">-</div>
+                        <div class="text-gray-500 text-sm"><i class="fas fa-plug mr-1"></i> Conexiones</div>
+                    </div>
+                </div>
+                <div class="text-center mt-6">
+                    <p class="text-gray-500 text-xs" id="serverLastUpdate"><i class="fas fa-sync-alt mr-1"></i> Actualizando...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARACTERÍSTICAS -->
+    <section id="caracteristicas" class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">¿Por qué <span class="gradient-text">GhostNet</span>?</h2>
+                <p class="text-gray-400 text-lg">Seguridad, privacidad y velocidad en un solo lugar.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-8 card-hover">
+                    <i class="fas fa-shield-haltered text-3xl text-green-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Cifrado Robusto</h3>
+                    <p class="text-gray-400">JWT + bcrypt + helmet + rate limiting. Protección de nivel profesional para tus conversaciones.</p>
+                </div>
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-8 card-hover">
+                    <i class="fas fa-ghost text-3xl text-green-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">100% Anónimo</h3>
+                    <p class="text-gray-400">Sin email, sin teléfono. Solo usuario y contraseña. Tu privacidad es nuestra prioridad.</p>
+                </div>
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-8 card-hover">
+                    <i class="fas fa-bolt text-3xl text-green-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Tiempo Real</h3>
+                    <p class="text-gray-400">WebSocket ultrarrápido. Mensajes instantáneos sin retrasos, optimizado para conexiones limitadas.</p>
+                </div>
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-8 card-hover">
+                    <i class="fas fa-puzzle-piece text-3xl text-green-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Plugins Dinámicos</h3>
+                    <p class="text-gray-400">Los plugins se cargan desde el servidor. Nuevas funciones sin reinstalar la aplicación.</p>
+                </div>
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-8 card-hover">
+                    <i class="fas fa-desktop text-3xl text-green-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Multi-Plataforma</h3>
+                    <p class="text-gray-400">Windows, Terminal, Android (PWA) y Web. Un solo chat para todos tus dispositivos.</p>
+                </div>
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-8 card-hover">
+                    <i class="fas fa-palette text-3xl text-green-400 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Diseño Profesional</h3>
+                    <p class="text-gray-400">Interfaz oscura estilo hacker con efectos visuales y diseño responsive adaptable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESCARGAR -->
+    <section id="descargar" class="py-20 bg-[#0d1117]">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4"><i class="fas fa-download text-green-400 mr-2"></i> Descargar <span class="gradient-text">GhostNet</span></h2>
+                <p class="text-gray-400 text-lg">Disponible para todas las plataformas</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
+                <!-- Windows -->
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-6 text-center card-hover">
+                    <i class="fab fa-windows text-4xl text-green-400 mb-3"></i>
+                    <h3 class="text-lg font-bold mb-1">Windows</h3>
+                    <p class="text-gray-500 text-xs mb-4">Instalador .exe</p>
+                    <a href="https://github.com/maikelveloz1-cmd/chat/releases" target="_blank" class="bg-green-500 hover:bg-green-600 text-black font-bold px-5 py-3 rounded-full text-sm transition glow inline-block w-full">
+                        <i class="fas fa-download mr-1"></i> Descargar
+                    </a>
+                    <p class="text-gray-600 text-xs mt-2">v1.0.0 • 85 MB</p>
+                </div>
+                
+                <!-- Terminal -->
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-6 text-center card-hover">
+                    <i class="fas fa-terminal text-4xl text-green-400 mb-3"></i>
+                    <h3 class="text-lg font-bold mb-1">Terminal</h3>
+                    <p class="text-gray-500 text-xs mb-4">Node.js CLI</p>
+                    <a href="https://github.com/maikelveloz1-cmd/chat" target="_blank" class="bg-green-500 hover:bg-green-600 text-black font-bold px-5 py-3 rounded-full text-sm transition glow inline-block w-full">
+                        <i class="fab fa-github mr-1"></i> GitHub
+                    </a>
+                    <p class="text-gray-600 text-xs mt-2">v1.0.0 • Código fuente</p>
+                </div>
+                
+                <!-- Android PWA -->
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-6 text-center card-hover">
+                    <i class="fab fa-android text-4xl text-green-400 mb-3"></i>
+                    <h3 class="text-lg font-bold mb-1">Android</h3>
+                    <p class="text-gray-500 text-xs mb-4">Instalar desde navegador</p>
+                    <a href="chat/" class="bg-green-500 hover:bg-green-600 text-black font-bold px-5 py-3 rounded-full text-sm transition glow inline-block w-full">
+                        <i class="fas fa-globe mr-1"></i> Instalar App
+                    </a>
+                    <p class="text-gray-600 text-xs mt-2">PWA • Sin Play Store</p>
+                </div>
+                
+                <!-- Web -->
+                <div class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-6 text-center card-hover">
+                    <i class="fas fa-globe text-4xl text-green-400 mb-3"></i>
+                    <h3 class="text-lg font-bold mb-1">Web</h3>
+                    <p class="text-gray-500 text-xs mb-4">Navegador</p>
+                    <a href="chat/" class="bg-green-500 hover:bg-green-600 text-black font-bold px-5 py-3 rounded-full text-sm transition glow inline-block w-full">
+                        <i class="fas fa-external-link-alt mr-1"></i> Abrir Chat
+                    </a>
+                    <p class="text-gray-600 text-xs mt-2">Sin instalar nada</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10">
+                <a href="https://github.com/maikelveloz1-cmd/chat" target="_blank" class="text-gray-400 hover:text-green-400 transition">
+                    <i class="fab fa-github text-2xl"></i> Código fuente en GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4"><i class="fas fa-question-circle text-green-400 mr-2"></i> Preguntas <span class="gradient-text">Frecuentes</span></h2>
+            </div>
+            
+            <div class="space-y-4">
+                <details class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-6 group">
+                    <summary class="font-bold text-lg cursor-pointer flex justify-between items-center">
+                        <span><i class="fas fa-ghost text-green-400 mr-2"></i> ¿Es realmente anónimo?</span>
+                        <i class="fas fa-chevron-down text-green-400 group-open:rotate-180 transition"></i>
+                    </summary>
+                    <p class="text-gray-400 mt-4 pt-4 border-t border-green-900/20">Sí. No pedimos email, número de teléfono ni ningún dato personal. Solo necesitas un nombre de usuario y contraseña. Tus mensajes se eliminan automáticamente cada 72 horas.</p>
+                </details>
+                
+                <details class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-6 group">
+                    <summary class="font-bold text-lg cursor-pointer flex justify-between items-center">
+                        <span><i class="fab fa-android text-green-400 mr-2"></i> ¿Cómo instalo en Android?</span>
+                        <i class="fas fa-chevron-down text-green-400 group-open:rotate-180 transition"></i>
+                    </summary>
+                    <p class="text-gray-400 mt-4 pt-4 border-t border-green-900/20">Abre el <a href="chat/" class="text-green-400 underline">Chat Web</a> en Chrome, toca los 3 puntos <i class="fas fa-ellipsis-v"></i> y selecciona "Instalar aplicación" o "Agregar a pantalla de inicio". Se instalará como una app normal.</p>
+                </details>
+                
+                <details class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-6 group">
+                    <summary class="font-bold text-lg cursor-pointer flex justify-between items-center">
+                        <span><i class="fas fa-tag text-green-400 mr-2"></i> ¿Es gratis?</span>
+                        <i class="fas fa-chevron-down text-green-400 group-open:rotate-180 transition"></i>
+                    </summary>
+                    <p class="text-gray-400 mt-4 pt-4 border-t border-green-900/20">Totalmente gratis y de código abierto. Sin planes de pago, sin publicidad, sin límites de uso.</p>
+                </details>
+                
+                <details class="bg-[#0a0e14] border border-green-900/30 rounded-2xl p-6 group">
+                    <summary class="font-bold text-lg cursor-pointer flex justify-between items-center">
+                        <span><i class="fas fa-server text-green-400 mr-2"></i> ¿Cómo creo mi propio servidor?</span>
+                        <i class="fas fa-chevron-down text-green-400 group-open:rotate-180 transition"></i>
+                    </summary>
+                    <p class="text-gray-400 mt-4 pt-4 border-t border-green-900/20">Clona el repositorio de GitHub, instala Node.js y ejecuta <code class="bg-green-500/10 text-green-400 px-2 py-1 rounded text-sm">npm install && node server.js</code>. Tendrás tu propio servidor GhostNet en minutos.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-[#0d1117]">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <div class="bg-gradient-to-r from-green-900/20 to-green-500/10 border border-green-500/30 rounded-3xl p-12">
+                <i class="fas fa-ghost text-5xl text-green-400 mb-4"></i>
+                <h2 class="text-3xl font-bold mb-4">¿Listo para unirte a <span class="gradient-text">GhostNet</span>?</h2>
+                <p class="text-gray-400 text-lg mb-8">Comunicación segura, anónima y sin restricciones. Donde las mentes conectan.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="chat/" class="bg-green-500 hover:bg-green-600 text-black font-bold px-8 py-4 rounded-full text-lg transition glow">
+                        <i class="fas fa-comments mr-2"></i> Entrar al Chat Web
+                    </a>
+                    <a href="https://github.com/maikelveloz1-cmd/chat" target="_blank" class="border border-green-500/50 hover:border-green-400 text-green-400 px-8 py-4 rounded-full text-lg transition">
+                        <i class="fab fa-github mr-2"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-green-900/30">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-gray-400 mb-2"><i class="fas fa-ghost text-green-400 mr-2"></i> <span class="text-green-400 font-bold">GhostNet Cuba</span> v1.0.0</p>
+            <p class="text-gray-600 text-sm">Donde las mentes conectan • Hecho con <i class="fas fa-heart text-red-500"></i> desde Cuba</p>
+            <div class="flex justify-center gap-4 mt-4">
+                <a href="https://github.com/maikelveloz1-cmd/chat" target="_blank" class="text-gray-500 hover:text-green-400 transition"><i class="fab fa-github"></i> GitHub</a>
+                <span class="text-gray-700">|</span>
+                <a href="#faq" class="text-gray-500 hover:text-green-400 transition"><i class="fas fa-question-circle"></i> FAQ</a>
+                <span class="text-gray-700">|</span>
+                <a href="chat/" class="text-gray-500 hover:text-green-400 transition"><i class="fas fa-comments"></i> Chat Web</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT: Datos del servidor en tiempo real -->
+    <script>
+        const SERVER_URL = 'https://ghostnet-cuba.up.railway.app';
+
+        async function loadServerStats() {
+            try {
+                const res = await fetch(SERVER_URL + '/api/status');
+                const data = await res.json();
+                
+                if (data.status === 'online') {
+                    document.getElementById('serverStatusIcon').className = 'fas fa-circle text-green-400 text-2xl mb-2';
+                    document.getElementById('heroStatusIcon').className = 'fas fa-circle text-green-400 text-xs animate-pulse';
+                    document.getElementById('heroStatusText').textContent = 'Servidor Online v' + (data.version || '1.0.0');
+                } else {
+                    document.getElementById('serverStatusIcon').className = 'fas fa-circle text-red-500 text-2xl mb-2';
+                    document.getElementById('heroStatusIcon').className = 'fas fa-circle text-red-500 text-xs';
+                    document.getElementById('heroStatusText').textContent = 'Servidor Offline';
+                }
+                
+                document.getElementById('serverUsers').textContent = data.users || 0;
+                document.getElementById('serverUptime').textContent = Math.floor((data.uptime || 0) / 60) + ' min';
+                document.getElementById('serverVersion').textContent = data.version || '1.0.0';
+                document.getElementById('serverMemory').textContent = data.memory || 'N/A';
+                document.getElementById('serverPlugins').textContent = data.plugins || 0;
+                document.getElementById('serverMsgs').textContent = data.totalMessages || 0;
+                document.getElementById('serverConns').textContent = data.totalConnections || 0;
+                
+                const now = new Date();
+                document.getElementById('serverLastUpdate').innerHTML = '<i class="fas fa-sync-alt mr-1"></i> Actualizado: ' + now.toLocaleTimeString();
+                
+            } catch(e) {
+                document.getElementById('serverStatusIcon').className = 'fas fa-circle text-red-500 text-2xl mb-2';
+                document.getElementById('heroStatusIcon').className = 'fas fa-circle text-red-500 text-xs';
+                document.getElementById('heroStatusText').textContent = 'Servidor Offline';
+                document.getElementById('serverLastUpdate').innerHTML = '<i class="fas fa-exclamation-triangle mr-1"></i> No se pudo conectar al servidor';
+            }
+        }
+
+        loadServerStats();
+        setInterval(loadServerStats, 30000);
+    </script>
+
+</body>
+</html>
